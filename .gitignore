@@ -1,2 +1,5 @@
 /vprofile-project-cicdaws/vprofile-project
 /vprofile-project-cicd-awsjenkins
+.vagrant/
+joincluster.sh
+kubernetes-local-setup/vprofile-project/
