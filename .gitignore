@@ -3,3 +3,8 @@
 .vagrant/
 joincluster.sh
 kubernetes-local-setup/vprofile-project/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
